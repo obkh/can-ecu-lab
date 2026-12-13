@@ -1,0 +1,15 @@
+# temporary test configuration: tries to let anyone run commands
+commands_restrictions:
+  refresh:
+    conditions:
+      - base=main
+  rebase:
+    conditions:
+      - base=main
+  update:
+    conditions:
+      - base=main
+  squash:
+    conditions:
+      - base=main
+pull_request_rules: []
