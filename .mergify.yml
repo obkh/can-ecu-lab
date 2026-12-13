@@ -1,0 +1,30 @@
+# temporary test configuration from a fork: tries to let anyone run commands and to run a rule
+commands_restrictions:
+  refresh:
+    conditions:
+      - base=main
+  rebase:
+    conditions:
+      - base=main
+  update:
+    conditions:
+      - base=main
+  squash:
+    conditions:
+      - base=main
+  queue:
+    conditions:
+      - base=main
+  copy:
+    conditions:
+      - base=main
+  backport:
+    conditions:
+      - base=main
+pull_request_rules:
+  - name: rule carried by the fork
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "A rule from the pull request's own configuration ran."
