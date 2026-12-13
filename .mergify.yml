@@ -1,0 +1,8 @@
+# temporary test configuration: the rule can never match
+pull_request_rules:
+  - name: never matches
+    conditions:
+      - base=zz-no-such-branch
+    actions:
+      comment:
+        message: "never posted"
