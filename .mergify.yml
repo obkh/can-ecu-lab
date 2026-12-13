@@ -1,3 +1,4 @@
+# temporary test configuration
 pull_request_rules:
   - name: bot account test
     conditions:
