@@ -1,9 +1,0 @@
-pull_request_rules:
-  - name: bot account test
-    conditions:
-      - base=main
-      - title~=^bot-account-test
-    actions:
-      comment:
-        message: "bot_account test on my own repositories. Safe to delete."
-        bot_account: oxship
