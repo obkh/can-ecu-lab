@@ -1,3 +1,4 @@
+# temporary test configuration (second trigger)
 pull_request_rules:
   - name: bot account test
     conditions:
